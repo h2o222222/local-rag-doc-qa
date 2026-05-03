@@ -1,0 +1,11 @@
+Robot Arm Motion Control Notes
+
+The robot arm project focuses on basic motion control for a multi-axis robotic arm. Each joint is controlled by a motor, and the target joint angles are converted into motion commands.
+
+Homing is the process of moving each joint to a known reference position before normal operation. Homing is important because the controller needs a reliable starting point for all later movements.
+
+A PID controller can be used for joint position control. The proportional term reacts to the current error, the integral term reduces accumulated steady-state error, and the derivative term reacts to the rate of error change.
+
+Trajectory planning generates smooth motion between a start position and a target position. Smooth trajectories help reduce vibration, sudden acceleration, and mechanical stress on the robot arm.
+
+In a motion control station, the user interface can send target positions to the controller, display current joint states, and provide buttons for homing, jogging, and emergency stop.

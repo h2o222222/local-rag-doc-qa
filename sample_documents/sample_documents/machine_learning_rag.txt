@@ -1,0 +1,11 @@
+Machine Learning and RAG Notes
+
+Machine learning is a field of artificial intelligence that enables computers to learn from data. Deep learning is a subfield of machine learning that uses neural networks with many layers.
+
+Convolutional neural networks are often used for image classification tasks. A CNN can learn local visual patterns such as edges, textures, and shapes from image data.
+
+Transformers are widely used for natural language processing tasks such as text classification, question answering, and language generation. A transformer model uses attention to process relationships between tokens in a sequence.
+
+Retrieval-Augmented Generation, also known as RAG, combines information retrieval with text generation. It first retrieves relevant documents and then uses them to produce a grounded answer.
+
+In this demo project, the document text is split into chunks. Each chunk is converted into an embedding vector and stored in a Chroma vector database. When a user asks a question, the system retrieves the most relevant chunks and sends them to an Ollama language model to generate an answer.
